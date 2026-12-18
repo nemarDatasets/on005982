@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Synchronous EEG and fMRI dataset on inner speech",
+  "description": "This dataset contains simultaneous EEG and fMRI recordings acquired during inner speech tasks in three participants, each recorded in two sessions. Participants silently produced one of eight words presented in random order, with each word repeated 40 times. Data were acquired with a 3T MRI scanner and a 64-channel BrainProducts EEG system, and the EEG underwent pulse artifact removal.",
+  "methods_description": "Simultaneous EEG-fMRI acquisition with a 3T MRI scanner and a 64-channel BrainProducts EEG system sampled at 5000 Hz; fMRI TR was 2 s. Each trial comprised a 2 s fixation, a 2 s stimulus display and a 12 s rest. Eight words were presented in random order, each repeated 40 times. EEG pulse artifacts were removed with BrainVision Analyzer.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -10,6 +12,30 @@
     "Debashis Das Chakladar": {},
     "Sumit Rakesh": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fMRI"
+    },
+    {
+      "term": "simultaneous EEG-fMRI"
+    },
+    {
+      "term": "inner speech"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005982.v1.0.0",
@@ -36,7 +62,7 @@
     {
       "funder_name": "Lulea University of Technology",
       "award_number": "LTU-4908-2022",
-      "award_title": "Labbfonden Medel för infrastruktur vid Luleå tekniska universitet, 2023"
+      "award_title": "Labbfonden Medel för infrastruktur vid Luleå tekniska universitet"
     },
     {
       "funder_name": "Kempe Foundation",
@@ -44,14 +70,14 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Structural MRI Dataset",
   "modalities": [
     "anat",
     "func",
     "eeg"
   ],
-  "resource_type_specific": "Structural MRI Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "14.79 GB (25 files)"
   ],
   "formats": [
     ".eeg",
@@ -62,25 +88,6 @@
     ".tsv",
     ".vhdr",
     ".vmrk"
-  ],
-  "description": "This dataset contains simultaneous EEG and fMRI recordings acquired during an inner speech task. Three participants each completed two sessions, silently producing one of eight words presented in random order. EEG was recorded with a 64-channel BrainProducts system inside a 3T MRI scanner, and pulse artifacts were removed from the EEG data.",
-  "methods_description": "Simultaneous EEG-fMRI was acquired using a 3T MRI scanner and a 64-channel BrainProducts EEG system sampled at 5000 Hz, with fMRI TR of 2 s. Each trial consisted of a 2 s fixation, a 2 s stimulus display, and a 12 s rest. Eight words were presented in random order, each repeated 40 times. EEG pulse artifacts were removed with BrainVision Analyzer.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "fMRI"
-    },
-    {
-      "term": "simultaneous EEG-fMRI"
-    },
-    {
-      "term": "inner speech"
-    },
-    {
-      "term": "imagined speech"
-    }
   ],
   "source_hash": "4174712394d7f0cea38a41eaa87fc3b49237d86d6597dd5372d33677689c5bda"
 }
