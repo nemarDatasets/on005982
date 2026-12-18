@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Synchronous EEG and fMRI dataset on inner speech",
-  "description": "This dataset contains simultaneous EEG and fMRI recordings acquired during inner speech tasks in three participants, each recorded in two sessions. Participants silently produced one of eight words presented in random order, with each word repeated 40 times. Data were acquired with a 3T MRI scanner and a 64-channel BrainProducts EEG system, and the EEG underwent pulse artifact removal.",
-  "methods_description": "Simultaneous EEG-fMRI acquisition with a 3T MRI scanner and a 64-channel BrainProducts EEG system sampled at 5000 Hz; fMRI TR was 2 s. Each trial comprised a 2 s fixation, a 2 s stimulus display and a 12 s rest. Eight words were presented in random order, each repeated 40 times. EEG pulse artifacts were removed with BrainVision Analyzer.",
+  "description": "This dataset contains simultaneous EEG and fMRI recordings from three participants, each with two sessions, performing an inner speech task. Eight words were presented in random order, each repeated 40 times. The EEG was preprocessed for pulse artifact removal and is organized in BIDS format alongside functional MRI data.",
+  "methods_description": "Data were acquired with a 3T MRI scanner (TR = 2 s) and a 64-channel BrainProducts EEG system sampled at 5000 Hz. Each trial consisted of a 2 s fixation, a 2 s word stimulus, and a 12 s rest. EEG pulse artifacts were removed using BrainVision Analyzer.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -87,7 +87,8 @@
     ".nii",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "4174712394d7f0cea38a41eaa87fc3b49237d86d6597dd5372d33677689c5bda"
+  "source_hash": "9c0ba88c1c68794a385b65357b950644f2596467e2aeb904cedb3d27ab57aec9"
 }
